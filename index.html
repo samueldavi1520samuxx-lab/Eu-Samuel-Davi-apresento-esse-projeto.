@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Meu Primeiro Site - Samuel Davi</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #101827, #263b60);
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.container {
+  padding: 35px 20px;
+  max-width: 500px;
+  width: 90%;
+  background: #ffffff12;
+  border: 1px solid #ffffff30;
+  border-radius: 25px;
+  box-shadow: 0 10px 40px #0005;
+}
+
+h1 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.boneco {
+  font-size: 90px;
+  animation: ola 1s infinite alternate;
+  display: inline-block;
+  margin: 20px;
+}
+
+@keyframes ola {
+  from {
+    transform: rotate(-12deg);
+  }
+  to {
+    transform: rotate(12deg);
+  }
+}
+
+h2 {
+  font-size: 25px;
+  margin: 15px;
+  color: #60a5fa;
+}
+
+p {
+  font-size: 17px;
+  margin: 12px;
+  line-height: 1.6;
+}
+
+.botao {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 14px 25px;
+  border-radius: 12px;
+  font-size: 16px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+.botao:hover {
+  background: #3b82f6;
+  transform: scale(1.05);
+}
+
+footer {
+  margin-top: 30px;
+  color: #cbd5e1;
+  font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <h1>Olá, professor(a)!</h1>
+
+  <div class="boneco">🙋‍♂️</div>
+
+  <h2>Samuel Davi</h2>
+
+  <p>
+    Eu sou aluno do 7º ano,
+    turno da manhã.
+  </p>
+
+  <p>
+    Apresento meu primeiro site!
+  </p>
+
+  <button class="botao" onclick="mensagem()">
+    Clique aqui!
+  </button>
+
+  <footer>
+    Meu primeiro projeto de programação
+    <br>
+    Desenvolvido por Samuel Davi
+  </footer>
+
+</div>
+
+<script>
+function mensagem() {
+  alert("Olá, professor(a)! Este é meu primeiro site. Obrigado por visitar!");
+}
+</script>
+
+</body>
+</html>
+ 
